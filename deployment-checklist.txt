@@ -1,0 +1,19 @@
+=========================================
+      PRODUCTION DEPLOYMENT CHECKLIST
+=========================================
+Generated on: 2026-06-21T18:03:04.745Z
+
+1. ENVIRONMENT CONFIGURATION:
+   [ ] Set OPENAI_API_KEY in production env (Required for AI symptoms checker)
+   [ ] Set JWT_SECRET in production env (Use a strong secret key)
+   [ ] Set MONGODB_URI in production env (If empty, falls back to in-memory mode)
+   [ ] Set PORT in production env (Defaults to 5000)
+   [ ] Set CLIENT_URL in production env (Defaults to http://localhost:5173)
+
+2. SYSTEM CHECKS:
+   [ ] Run database migration or verify connection to MongoDB
+   [ ] Check that server binds correctly on port
+   [ ] Verify the health check endpoint returns 200 OK at /health
+
+3. LAUNCH COMMAND:
+   [ ] Start application: "npm start" (server-side)
